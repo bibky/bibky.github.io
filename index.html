@@ -183,38 +183,14 @@ body{margin:0}
         <h3><span class="en">Implied volatility surfaces for BTC and ETH options</span><span class="ru">Поверхности подразумеваемой волатильности опционов на BTC и ETH</span></h3>
         <p class="meta"><span class="en">Supervisor R.V. Grinis (MIPT) · 2025 – present</span><span class="ru">Научный руководитель Р.В. Гринис (МФТИ) · 2025 – н.в.</span></p>
         <ul class="en">
-          <li>Built a Python pipeline for Deribit options tick data (Nov 2024 – Apr 2025): nanosecond timestamps, OTM filtering, log-moneyness axes. Rewrote the hot loops in Numba (@njit).</li>
-          <li>Calibrated SABR (with a separate ATM branch) and SVI to daily smiles and checked the surfaces for arbitrage.</li>
-          <li>Built time series of model parameters and studied the distributions of their log-returns: Jarque–Bera and Shapiro–Wilk tests reject normality.</li>
+          <li>Built a Python pipeline for Deribit options tick data (Nov 2024 – Apr 2025).</li>
+          <li>Built time series of model parameters and studied the distributions of their log-returns.</li>
         </ul>
         <ul class="ru">
-          <li>Собрал на Python пайплайн обработки тиковых данных опционов Deribit (ноябрь 2024 – апрель 2025): наносекундные метки времени, фильтрация OTM, оси в лог-манинессе. Узкие места переписал на Numba (@njit).</li>
-          <li>Калибровал SABR (с отдельной ATM-веткой) и SVI на дневные улыбки, проверял поверхности на арбитраж.</li>
-          <li>Построил временные ряды параметров моделей и изучил распределения их лог-доходностей: тесты Жарка–Бера и Шапиро–Уилка отвергают нормальность.</li>
+          <li>Собрал на Python пайплайн обработки тиковых данных опционов Deribit (ноябрь 2024 – апрель 2025)</li>
+          <li>Построил временные ряды параметров моделей и изучил распределения их лог-доходностей.</li>
         </ul>
         <div class="chips"><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">Numba</span><span class="chip">SciPy</span><span class="chip">Matplotlib</span><span class="chip">Parquet</span></div>
-      </div>
-    </section>
-
-    <section id="themes">
-      <div class="sec-head"><h2><span class="en">Research themes</span><span class="ru">Направления</span></h2></div>
-      <div class="themes">
-        <div>
-          <h3><span class="en">Volatility modeling</span><span class="ru">Моделирование волатильности</span></h3>
-          <p><span class="en">SABR and SVI calibration to option smiles, arbitrage checks on the resulting surfaces.</span><span class="ru">Калибровка SABR и SVI на улыбки опционов, проверка получаемых поверхностей на арбитраж.</span></p>
-        </div>
-        <div>
-          <h3><span class="en">High-frequency market data</span><span class="ru">Высокочастотные рыночные данные</span></h3>
-          <p><span class="en">Processing large volumes of exchange tick data in Python, with Numba for the heavy loops and Parquet for storage.</span><span class="ru">Обработка больших объёмов биржевых тиковых данных на Python: Numba для тяжёлых циклов, Parquet для хранения.</span></p>
-        </div>
-        <div>
-          <h3><span class="en">Dynamics of model parameters</span><span class="ru">Динамика параметров моделей</span></h3>
-          <p><span class="en">Time series of calibrated parameters, distributions of their log-returns, hypothesis testing.</span><span class="ru">Временные ряды откалиброванных параметров, распределения их лог-доходностей, проверка гипотез.</span></p>
-        </div>
-        <div>
-          <h3><span class="en">Machine learning for pricing</span><span class="ru">Машинное обучение для ценообразования</span></h3>
-          <p><span class="en">Differential machine learning: training on pathwise derivatives to learn prices and Greeks together.</span><span class="ru">Дифференциальное машинное обучение: обучение на потраекторных производных, чтобы одновременно восстанавливать цены и греки.</span></p>
-        </div>
       </div>
     </section>
 
@@ -232,7 +208,7 @@ body{margin:0}
         <article class="item">
           <div class="item-top">
             <h3><span class="en">Reproduction of “Differential Machine Learning” (Huge &amp; Savine, 2020)</span><span class="ru">Воспроизведение статьи «Differential Machine Learning» (Huge &amp; Savine, 2020)</span></h3>
-            <span class="badge prog"><span class="en">in progress</span><span class="ru">в работе</span></span>
+            <span class="badge done"><span class="en">done</span><span class="ru">завершён</span></span>
           </div>
           <p class="meta"><span class="en">Team project · Yandex SHAD course · Oct 2026</span><span class="ru">Командный проект · курс ШАД Яндекса · октябрь 2026</span></p>
           <ul class="en">
@@ -264,7 +240,7 @@ body{margin:0}
         <article class="item">
           <div class="item-top">
             <h3><span class="en">Sibur PolyLab — Chief Specialist</span><span class="ru">Сибур ПолиЛаб — главный специалист</span></h3>
-            <span class="meta"><span class="en">Jan 2025 – Aug 2025</span><span class="ru">янв. 2025 – авг. 2025</span></span>
+            <span class="meta"><span class="en">Dec 2024 – Aug 2025</span><span class="ru">дек. 2024 – авг. 2025</span></span>
           </div>
           <ul class="en">
             <li>Collected, cleaned and analyzed IR-spectra data for training and validating ML models together with the SBER AIRI team.</li>
